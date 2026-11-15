@@ -1,0 +1,26 @@
+## @file
+#  ResetSystemLib for the PS4. The FADT has no reset register and there is no 8042/CF9 reset;
+#  the PS4 reboots and powers off through the southbridge EMC (ICC). Until that is wired up,
+#  every reset request is logged and the CPU is parked.
+##
+
+[Defines]
+  INF_VERSION    = 0x00010005
+  BASE_NAME      = Ps4ResetSystemLib
+  FILE_GUID      = 6c9d2f1e-8a4b-4c3d-9e5f-1a2b3c4d5e6f
+  MODULE_TYPE    = BASE
+  VERSION_STRING = 1.0
+  LIBRARY_CLASS  = ResetSystemLib
+
+[Sources]
+  Ps4ResetSystemLib.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+  Ps4Pkg/Ps4Pkg.dec
+
+[LibraryClasses]
+  BaseLib
+  DebugLib
+  Ps4ReturnLib

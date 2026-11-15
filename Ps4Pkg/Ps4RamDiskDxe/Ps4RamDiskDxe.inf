@@ -1,0 +1,40 @@
+## @file
+#  Registers the disk image the shim left in reserved memory (PS4_PLATFORM_INFO_HOB.RamDiskBase)
+#  as a RAM disk, so the boot manager sees it as a removable disk, and sets OpenCore's cached CPU
+#  frequency variable (the PM timer it measures with does not count on the PS4).
+##
+
+[Defines]
+  INF_VERSION    = 0x00010005
+  BASE_NAME      = Ps4RamDiskDxe
+  FILE_GUID      = 3d7a52c1-9b0e-4f6a-8c21-5e94b7a0d613
+  MODULE_TYPE    = DXE_DRIVER
+  VERSION_STRING = 1.0
+  ENTRY_POINT    = Ps4RamDiskDxeEntry
+
+[Sources]
+  Ps4RamDiskDxe.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+  Ps4Pkg/Ps4Pkg.dec
+
+[LibraryClasses]
+  UefiDriverEntryPoint
+  UefiBootServicesTableLib
+  UefiRuntimeServicesTableLib
+  HobLib
+  DebugLib
+
+[Guids]
+  gPs4PlatformInfoHobGuid
+  gEfiVirtualDiskGuid
+
+[Protocols]
+  gEfiRamDiskProtocolGuid
+  gEfiVariableArchProtocolGuid
+  gEfiVariableWriteArchProtocolGuid
+
+[Depex]
+  gEfiRamDiskProtocolGuid AND gEfiVariableArchProtocolGuid AND gEfiVariableWriteArchProtocolGuid

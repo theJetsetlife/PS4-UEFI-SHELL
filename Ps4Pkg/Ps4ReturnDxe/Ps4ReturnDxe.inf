@@ -1,0 +1,37 @@
+## @file
+#  Returns to Linux (via the shim) a while after the boot manager starts, and as a watchdog.
+##
+
+[Defines]
+  INF_VERSION    = 0x00010005
+  BASE_NAME      = Ps4ReturnDxe
+  FILE_GUID      = 8f1c2b6d-4a3e-4d9b-a7c5-0e6f1d2b3c4a
+  MODULE_TYPE    = DXE_DRIVER
+  VERSION_STRING = 1.0
+  ENTRY_POINT    = Ps4ReturnDxeEntry
+
+[Sources]
+  Ps4ReturnDxe.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  Ps4Pkg/Ps4Pkg.dec
+
+[LibraryClasses]
+  UefiDriverEntryPoint
+  UefiBootServicesTableLib
+  UefiLib
+  DebugLib
+  HobLib
+  Ps4ReturnLib
+
+[Guids]
+  gEfiEventReadyToBootGuid
+  gPs4PlatformInfoHobGuid
+
+[FixedPcd]
+  gPs4TokenSpaceGuid.PcdPs4ReturnAfterBootSeconds
+  gPs4TokenSpaceGuid.PcdPs4WatchdogSeconds
+
+[Depex]
+  TRUE

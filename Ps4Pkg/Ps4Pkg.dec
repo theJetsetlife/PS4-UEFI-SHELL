@@ -1,0 +1,42 @@
+## @file
+#  PS4 (Aeolia / Fat) platform pieces for EDK2's UefiPayloadPkg, started by the ps4 shim.
+##
+
+[Defines]
+  DEC_SPECIFICATION = 0x00010005
+  PACKAGE_NAME      = Ps4Pkg
+  PACKAGE_GUID      = b14fa0fb-f526-4b8d-9a68-77ec78e65fd1
+  PACKAGE_VERSION   = 0.1
+
+[Includes]
+  Include
+
+[Guids]
+  ## Token space for the PCDs below.
+  gPs4TokenSpaceGuid       = { 0xa955efda, 0x05ea, 0x4ace, { 0xa8, 0x94, 0x00, 0x90, 0xfc, 0xb8, 0x1b, 0xe3 } }
+  ## GUIDed HOB from the shim: PS4_PLATFORM_INFO_HOB (Include/Guid/Ps4PlatformInfoHob.h).
+  gPs4PlatformInfoHobGuid  = { 0xb9a8e14d, 0xceea, 0x4557, { 0x8c, 0xbf, 0xf9, 0x62, 0x77, 0x1f, 0xe0, 0x73 } }
+
+[PcdsFixedAtBuild]
+  ## TSC frequency used when the shim's HOB is missing (Fat CUH-1115A, Linux EMC calibration).
+  gPs4TokenSpaceGuid.PcdPs4TscFrequencyDefault|1593674304|UINT64|0x00000001
+  ## Framebuffer debug console (Ps4FbSerialPortLib). Matches what amdgpu left on the Fat.
+  gPs4TokenSpaceGuid.PcdPs4FbBase|0x13F000000|UINT64|0x00000002
+  gPs4TokenSpaceGuid.PcdPs4FbWidth|1920|UINT32|0x00000003
+  gPs4TokenSpaceGuid.PcdPs4FbHeight|1080|UINT32|0x00000004
+  gPs4TokenSpaceGuid.PcdPs4FbStride|7680|UINT32|0x00000005
+  ## Physical address of the console cursor shared by every module (inside the shim's
+  ## reserved crash region: top 64 KiB of 0x10000000..0x13FFFFFF).
+  gPs4TokenSpaceGuid.PcdPs4FbConsoleState|0x13FF0000|UINT64|0x00000006
+  ## QEMU harness only: also copy console output to I/O port 0xE9 (QEMU's debug console).
+  gPs4TokenSpaceGuid.PcdPs4DebugPortE9|FALSE|BOOLEAN|0x00000007
+  ## Round trip back to Linux (shim's resume entry, RAM log) - see shim/shim_params.h.
+  gPs4TokenSpaceGuid.PcdPs4ReturnToShim|TRUE|BOOLEAN|0x00000008
+  gPs4TokenSpaceGuid.PcdPs4ShimResumeEntry|0x10000410|UINT64|0x00000009
+  gPs4TokenSpaceGuid.PcdPs4LogBuffer|0x18000000|UINT64|0x0000000A
+  gPs4TokenSpaceGuid.PcdPs4LogSize|0x1000000|UINT64|0x0000000B
+  ## Seconds after ReadyToBoot, and overall watchdog seconds, before returning to Linux (0 = never).
+  ## The watchdog also bounds an OpenCore run (boot.efi loads ~100 MB from the RAM disk) until
+  ## ExitBootServices, after which no timer fires.
+  gPs4TokenSpaceGuid.PcdPs4ReturnAfterBootSeconds|20|UINT32|0x0000000C
+  gPs4TokenSpaceGuid.PcdPs4WatchdogSeconds|600|UINT32|0x0000000D

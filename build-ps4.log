@@ -1,0 +1,589 @@
+Building FIT for DSC file UefiPayloadPkg/UefiPayloadPkg.dsc
+build -p UefiPayloadPkg/UefiPayloadPkg.dsc -b DEBUG -a X64 -t GCC -y /work/edk2/Build/UefiPayloadPkgX64/UefiUniversalPayload.txt  -D BUILD_ARCH=X64 -D UNIVERSAL_PAYLOAD=TRUE -D PS4=TRUE -D PS4_FB_DEBUG=TRUE -D MAX_LOGICAL_PROCESSORS=1 -D TIMER_SUPPORT=LAPIC -D RAM_DISK_ENABLE=TRUE -D SERIAL_DRIVER_ENABLE=FALSE -D DISABLE_SERIAL_TERMINAL=TRUE -D PS4_LOG_LEVEL=0x80000042 -D UNIVERSAL_PAYLOAD_FORMAT=ELF
+Build environment: Linux-7.3.3-1-cachyos-x86_64-with-glibc2.39
+Build start time: 15:53:47, Nov.14 2026
+
+WORKSPACE        = /work/edk2
+PACKAGES_PATH    = /work/edk2:/work
+EDK_TOOLS_PATH   = /work/edk2/BaseTools
+CONF_PATH        = /work/edk2/Conf
+PYTHON_COMMAND   = python3
+
+
+Processing meta-data .
+Architecture(s)  = X64
+Build target     = DEBUG
+Toolchain        = GCC
+
+Active Platform          = /work/edk2/UefiPayloadPkg/UefiPayloadPkg.dsc
+.... done!
+Building ... /work/edk2/MdePkg/Library/UefiDriverEntryPoint/UefiDriverEntryPoint.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/StackCheckLibNull/StackCheckLibNull.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/UefiLib/UefiLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/UefiRuntimeServicesTableLib/UefiRuntimeServicesTableLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiPayloadPkg/Library/DxeHobListLib/DxeHobListLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/DxeReportStatusCodeLib/DxeReportStatusCodeLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/UefiBootServicesTableLib/UefiBootServicesTableLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/UefiDevicePathLib/UefiDevicePathLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/UefiMemoryAllocationLib/UefiMemoryAllocationLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BasePrintLib/BasePrintLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BaseMemoryLibRepStr/BaseMemoryLibRepStr.inf [X64]
+Building ... /work/edk2/MdePkg/Library/BaseLib/BaseLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/PeiDxeDebugLibReportStatusCode/PeiDxeDebugLibReportStatusCode.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/DxePcdLib/DxePcdLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiPayloadPkg/Library/DxeHobLib/DxeHobLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiPayloadPkg/Library/DebugPrintErrorLevelLibHob/DebugPrintErrorLevelLibHob.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/RegisterFilterLibNull/RegisterFilterLibNull.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/Acpi/AcpiTableDxe/AcpiTableDxe.inf [X64]
+Building ... /work/edk2/UefiPayloadPkg/Library/PlatformBootManagerLib/PlatformBootManagerLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/BootLogoLib/BootLogoLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiPayloadPkg/Library/PlatformHookLib/PlatformHookLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Bus/Pci/EhciDxe/EhciDxe.inf [X64]
+Building ... /work/edk2/ShellPkg/Library/UefiShellNetwork1CommandsLib/UefiShellNetwork1CommandsLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/ShellPkg/Library/UefiShellDebug1CommandsLib/UefiShellDebug1CommandsLib.inf [X64]
+Building ... /work/edk2/ShellPkg/Library/UefiShellInstall1CommandsLib/UefiShellInstall1CommandsLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/ShellPkg/Library/UefiShellDriver1CommandsLib/UefiShellDriver1CommandsLib.inf [X64]
+Building ... /work/edk2/ShellPkg/Library/UefiShellLevel3CommandsLib/UefiShellLevel3CommandsLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/ShellPkg/Library/UefiShellLevel2CommandsLib/UefiShellLevel2CommandsLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/ShellPkg/Library/UefiShellLevel1CommandsLib/UefiShellLevel1CommandsLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/ShellPkg/Library/UefiShellBcfgCommandLib/UefiShellBcfgCommandLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/ShellPkg/Library/UefiShellCommandLib/UefiShellCommandLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/ShellPkg/Library/UefiHandleParsingLib/UefiHandleParsingLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Bus/Pci/SdMmcPciHcDxe/SdMmcPciHcDxe.inf [X64]
+Building ... /work/edk2/MdeModulePkg/Bus/Pci/NvmExpressDxe/NvmExpressDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/Console/ConSplitterDxe/ConSplitterDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/UefiUsbLib/UefiUsbLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Bus/Pci/PciBusDxe/PciBusDxe.inf [X64]
+Building ... /work/edk2/NetworkPkg/Library/DxeNetLib/DxeNetLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/ShellPkg/Library/UefiShellLib/UefiShellLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/UefiFileHandleLib/UefiFileHandleLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/Ps4Pkg/Library/Ps4ResetSystemLib/Ps4ResetSystemLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Bus/Usb/UsbBusDxe/UsbBusDxe.inf [X64]
+Building ... /work/edk2/MdeModulePkg/Bus/Pci/UhciDxe/UhciDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/OvmfPkg/Library/NestedInterruptTplLib/NestedInterruptTplLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Bus/Pci/SataControllerDxe/SataControllerDxe.inf [X64]
+Building ... /work/edk2/MdeModulePkg/Library/BootMaintenanceManagerUiLib/BootMaintenanceManagerUiLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/BootManagerUiLib/BootManagerUiLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/DeviceManagerUiLib/DeviceManagerUiLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/UefiApplicationEntryPoint/UefiApplicationEntryPoint.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/FileExplorerLib/FileExplorerLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Bus/Sd/EmmcDxe/EmmcDxe.inf [X64]
+Building ... /work/edk2/UefiPayloadPkg/BlSupportDxe/BlSupportDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/Disk/DiskIoDxe/DiskIoDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/VariablePolicyLib/VariablePolicyLibRuntimeDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/BaseVariableFlashInfoLib/BaseVariableFlashInfoLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/VarCheckLib/VarCheckLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/AuthVariableLibNull/AuthVariableLibNull.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/TpmMeasurementLibNull/TpmMeasurementLibNull.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/WatchdogTimerDxe/WatchdogTimer.inf [X64]
+Building ... /work/edk2/MdeModulePkg/Library/CustomizedDisplayLib/CustomizedDisplayLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/HiiDatabaseDxe/HiiDatabaseDxe.inf [X64]
+Building ... /work/Ps4Pkg/Ps4RamDiskDxe/Ps4RamDiskDxe.inf [X64]
+Building ... /work/edk2/UefiCpuPkg/Library/MpInitLib/DxeMpInitLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiCpuPkg/Library/MtrrLib/MtrrLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiCpuPkg/Library/AmdSvsmLibNull/AmdSvsmLibNull.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiCpuPkg/Library/MicrocodeLib/MicrocodeLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiCpuPkg/Library/CpuPageTableLib/CpuPageTableLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/GptLib/GptLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/FrameBufferBltLib/FrameBufferBltLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiPayloadPkg/Library/PciHostBridgeLib/PciHostBridgeLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/PciSegmentLibSegmentInfo/BasePciSegmentLibSegmentInfo.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BasePciLibPciExpress/BasePciLibPciExpress.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiPayloadPkg/Library/PciSegmentInfoLibAcpiBoardInfo/PciSegmentInfoLibAcpiBoardInfo.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BasePciExpressLib/BasePciExpressLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Bus/Sd/SdDxe/SdDxe.inf [X64]
+Building ... /work/edk2/MdeModulePkg/Library/DxeSecurityManagementLib/DxeSecurityManagementLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/UefiBootManagerLib/UefiBootManagerLib.inf [X64]
+Building ... /work/edk2/MdePkg/Library/DxeServicesTableLib/DxeServicesTableLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/UefiHiiLib/UefiHiiLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/UefiSortLib/UefiSortLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/UefiHiiServicesLib/UefiHiiServicesLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/UefiScsiLib/UefiScsiLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/EmbeddedPkg/Library/VirtualRealTimeClockLib/VirtualRealTimeClockLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/EmbeddedPkg/Library/TimeBaseLib/TimeBaseLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/FatPkg/EnhancedFatDxe/Fat.inf [X64]
+Building ... /work/edk2/MdeModulePkg/Library/VariablePolicyHelperLib/VariablePolicyHelperLib.inf [X64]
+Building ... /work/edk2/MdeModulePkg/Library/DxeCapsuleLibNull/DxeCapsuleLibNull.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/RuntimeDxeReportStatusCodeLib/RuntimeDxeReportStatusCodeLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/UefiRuntimeLib/UefiRuntimeLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/Disk/UnicodeCollation/EnglishDxe/EnglishDxe.inf [X64]
+Building ... /work/edk2/MdeModulePkg/Library/LzmaCustomDecompressLib/LzmaCustomDecompressLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BaseOrderedCollectionRedBlackTreeLib/BaseOrderedCollectionRedBlackTreeLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/ImagePropertiesRecordLib/ImagePropertiesRecordLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiCpuPkg/Library/CpuExceptionHandlerLib/DxeCpuExceptionHandlerLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/DebugAgentLibNull/DebugAgentLibNull.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/DxeServicesLib/DxeServicesLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BasePerformanceLibNull/BasePerformanceLibNull.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BaseUefiDecompressLib/BaseUefiDecompressLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BaseCacheMaintenanceLib/BaseCacheMaintenanceLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/DxeExtractGuidedSectionLib/DxeExtractGuidedSectionLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BasePeCoffGetEntryPointLib/BasePeCoffGetEntryPointLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BaseSynchronizationLib/BaseSynchronizationLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiCpuPkg/Library/CcExitLibNull/CcExitLibNull.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiCpuPkg/Library/BaseXApicX2ApicLib/BaseXApicX2ApicLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/DxeCoreMemoryAllocationLib/DxeCoreMemoryAllocationLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/DxeCoreHobLib/DxeCoreHobLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/DxeCoreEntryPoint/DxeCoreEntryPoint.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Bus/Usb/UsbMassStorageDxe/UsbMassStorageDxe.inf [X64]
+Building ... /work/Ps4Pkg/Library/Ps4TscTimerLib/Ps4TscTimerLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/DevicePathDxe/DevicePathDxe.inf [X64]
+Building ... /work/edk2/UefiPayloadPkg/Library/PayloadEntryMemoryAllocationLib/PayloadEntryMemoryAllocationLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiCpuPkg/Library/BaseArchSupportLib/BaseArchSupportLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/HobPrintLib/HobPrintLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BaseCpuLib/BaseCpuLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BasePeCoffLib/BasePeCoffLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BasePeCoffExtraActionLibNull/BasePeCoffExtraActionLibNull.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BaseSafeIntLib/BaseSafeIntLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BaseDebugLibSerialPort/BaseDebugLibSerialPort.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/Ps4Pkg/Library/Ps4FbSerialPortLib/Ps4FbSerialPortLib.inf [X64]
+"gcc" -MMD -MF /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/Ps4Pkg/Library/Ps4FbSerialPortLib/Ps4FbSerialPortLib/OUTPUT/Ps4FbSerialPortLib.obj.deps -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-bounds -include AutoGen.h -fno-common -fstack-protector -ffunction-sections -fdata-sections -DSTRING_ARRAY_NAME=Ps4FbSerialPortLibStrings -mstack-protector-guard=global -m64 "-DEFIAPI=__attribute__((ms_abi))" -maccumulate-outgoing-args -mno-red-zone -Wno-address -mcmodel=small -fpie -fno-asynchronous-unwind-tables -Wno-address -fno-omit-frame-pointer -flto -DUSING_LTO -D DISABLE_NEW_DEPRECATED_INTERFACES  -c -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/Ps4Pkg/Library/Ps4FbSerialPortLib/Ps4FbSerialPortLib/OUTPUT/./Ps4FbSerialPortLib.obj -I/work/Ps4Pkg/Library/Ps4FbSerialPortLib -I/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/Ps4Pkg/Library/Ps4FbSerialPortLib/Ps4FbSerialPortLib/DEBUG -I/work/edk2/MdePkg -I/work/edk2/MdePkg/Include -I/work/edk2/MdePkg/Test/UnitTest/Include -I/work/edk2/MdePkg/Test/Mock/Include -I/work/edk2/MdePkg/Library/MipiSysTLib/mipisyst/library/include -I/work/edk2/MdePkg/Include/X64 -I/work/Ps4Pkg -I/work/Ps4Pkg/Include /work/Ps4Pkg/Library/Ps4FbSerialPortLib/Ps4FbSerialPortLib.c
+Building ... /work/edk2/MdePkg/Library/BaseIoLibIntrinsic/BaseIoLibIntrinsic.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/Ps4Pkg/Library/Ps4ReturnLib/Ps4ReturnLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiPayloadPkg/Library/PayloadEntryHobLib/HobLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiPayloadPkg/Library/PayloadEntryHelperLib/PayloadEntryHelperLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+rm -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/Ps4Pkg/Library/Ps4FbSerialPortLib/Ps4FbSerialPortLib/OUTPUT/Ps4FbSerialPortLib.lib
+Building ... /work/edk2/MdePkg/Library/BasePcdLibNull/BasePcdLibNull.inf [X64]
+"gcc-ar" cr /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/Ps4Pkg/Library/Ps4FbSerialPortLib/Ps4FbSerialPortLib/OUTPUT/Ps4FbSerialPortLib.lib  @/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/Ps4Pkg/Library/Ps4FbSerialPortLib/Ps4FbSerialPortLib/OUTPUT/object_files.lst
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/SmbiosDxe/SmbiosDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/MemoryTest/NullMemoryTestDxe/NullMemoryTestDxe.inf [X64]
+Building ... /work/edk2/MdeModulePkg/Universal/BdsDxe/BdsDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/Console/GraphicsConsoleDxe/GraphicsConsoleDxe.inf [X64]
+Building ... /work/edk2/MdeModulePkg/Universal/EbcDxe/EbcDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Bus/Usb/UsbMouseDxe/UsbMouseDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/ReportStatusCodeRouter/RuntimeDxe/ReportStatusCodeRouterRuntimeDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/ShellPkg/Application/Shell/Shell.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Bus/Usb/UsbKbDxe/UsbKbDxe.inf [X64]
+Building ... /work/Ps4Pkg/Ps4ReturnDxe/Ps4ReturnDxe.inf [X64]
+Building ... /work/edk2/MdeModulePkg/Application/BootManagerMenuApp/BootManagerMenuApp.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/ShellPkg/DynamicCommand/TftpDynamicCommand/TftpDynamicCommand.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Bus/Scsi/ScsiDiskDxe/ScsiDiskDxe.inf [X64]
+Building ... /work/edk2/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/ResetSystemRuntimeDxe/ResetSystemRuntimeDxe.inf [X64]
+"gcc" -MMD -MF /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/OUTPUT/AutoGen.obj.deps -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-bounds -include AutoGen.h -fno-common -fstack-protector -ffunction-sections -fdata-sections -DSTRING_ARRAY_NAME=StatusCodeHandlerRuntimeDxeStrings -mstack-protector-guard=global -m64 "-DEFIAPI=__attribute__((ms_abi))" -maccumulate-outgoing-args -mno-red-zone -Wno-address -mcmodel=small -fpie -fno-asynchronous-unwind-tables -Wno-address -fno-omit-frame-pointer -flto -DUSING_LTO -D DISABLE_NEW_DEPRECATED_INTERFACES  -c -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/OUTPUT/./AutoGen.obj -I/work/edk2/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe -I/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/DEBUG -I/work/edk2/MdePkg -I/work/edk2/MdePkg/Include -I/work/edk2/MdePkg/Test/UnitTest/Include -I/work/edk2/MdePkg/Test/Mock/Include -I/work/edk2/MdePkg/Library/MipiSysTLib/mipisyst/library/include -I/work/edk2/MdePkg/Include/X64 -I/work/edk2/MdeModulePkg -I/work/edk2/MdeModulePkg/Include -I/work/edk2/MdeModulePkg/Test/Mock/Include -I/work/edk2/MdeModulePkg/Library/BrotliCustomDecompressLib/brotli/c/include -I/work/edk2/MdeModulePkg/Core/PrivateInclude /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/DEBUG/AutoGen.c
+Building ... /work/edk2/OvmfPkg/LocalApicTimerDxe/LocalApicTimerDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/PCD/Dxe/Pcd.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/Disk/RamDiskDxe/RamDiskDxe.inf [X64]
+"gcc" -MMD -MF /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/OUTPUT/AutoGen.obj.deps -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-bounds -include AutoGen.h -fno-common -fstack-protector -ffunction-sections -fdata-sections -DSTRING_ARRAY_NAME=PcdDxeStrings -mstack-protector-guard=global -m64 "-DEFIAPI=__attribute__((ms_abi))" -maccumulate-outgoing-args -mno-red-zone -Wno-address -mcmodel=small -fpie -fno-asynchronous-unwind-tables -Wno-address -fno-omit-frame-pointer -flto -DUSING_LTO -D DISABLE_NEW_DEPRECATED_INTERFACES  -c -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/OUTPUT/./AutoGen.obj -I/work/edk2/MdeModulePkg/Universal/PCD/Dxe -I/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/DEBUG -I/work/edk2/MdePkg -I/work/edk2/MdePkg/Include -I/work/edk2/MdePkg/Test/UnitTest/Include -I/work/edk2/MdePkg/Test/Mock/Include -I/work/edk2/MdePkg/Library/MipiSysTLib/mipisyst/library/include -I/work/edk2/MdePkg/Include/X64 -I/work/edk2/MdeModulePkg -I/work/edk2/MdeModulePkg/Include -I/work/edk2/MdeModulePkg/Test/Mock/Include -I/work/edk2/MdeModulePkg/Library/BrotliCustomDecompressLib/brotli/c/include -I/work/edk2/MdeModulePkg/Core/PrivateInclude /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/DEBUG/AutoGen.c
+Building ... /work/edk2/MdeModulePkg/Application/UiApp/UiApp.inf [X64]
+Building ... /work/edk2/MdeModulePkg/Bus/Ata/AtaBusDxe/AtaBusDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+rm -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/OUTPUT/StatusCodeHandlerRuntimeDxe.lib
+Building ... /work/edk2/MdeModulePkg/Bus/Pci/XhciDxe/XhciDxe.inf [X64]
+"gcc-ar" cr /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/OUTPUT/StatusCodeHandlerRuntimeDxe.lib  @/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/OUTPUT/object_files.lst
+"gcc" -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/DEBUG/StatusCodeHandlerRuntimeDxe.dll -nostdlib -Wl,-n,-q,--gc-sections -z common-page-size=0x40 -Wl,--entry,_ModuleEntryPoint -u _ModuleEntryPoint -Wl,-Map,/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/DEBUG/StatusCodeHandlerRuntimeDxe.map,--whole-archive -Wl,-melf_x86_64,--oformat=elf64-x86-64,-pie -Wl,--fatal-warnings -Wl,-z,noexecstack -Wl,-z,notext -flto -Os -z common-page-size=0x1000 -z common-page-size=0x1000 -z common-page-size=0x1000 -Wl,--start-group,@/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/OUTPUT/static_library_files.lst,--end-group -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-bounds -include AutoGen.h -fno-common -fstack-protector -ffunction-sections -fdata-sections -DSTRING_ARRAY_NAME=StatusCodeHandlerRuntimeDxeStrings -mstack-protector-guard=global -m64 "-DEFIAPI=__attribute__((ms_abi))" -maccumulate-outgoing-args -mno-red-zone -Wno-address -mcmodel=small -fpie -fno-asynchronous-unwind-tables -Wno-address -fno-omit-frame-pointer -flto -DUSING_LTO -D DISABLE_NEW_DEPRECATED_INTERFACES  -Wl,--defsym=PECOFF_HEADER_SIZE=0x228 -Wl,--script=/work/edk2/BaseTools/Scripts/GccBase.lds -Wno-error
+Building ... /work/edk2/MdeModulePkg/Universal/Variable/RuntimeDxe/VariableRuntimeDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/SetupBrowserDxe/SetupBrowserDxe.inf [X64]
+rm -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/OUTPUT/PcdDxe.lib
+Building ... /work/edk2/MdeModulePkg/Universal/MonotonicCounterRuntimeDxe/MonotonicCounterRuntimeDxe.inf [X64]
+"gcc-ar" cr /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/OUTPUT/PcdDxe.lib  @/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/OUTPUT/object_files.lst
+"gcc" -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/DEBUG/PcdDxe.dll -nostdlib -Wl,-n,-q,--gc-sections -z common-page-size=0x40 -Wl,--entry,_ModuleEntryPoint -u _ModuleEntryPoint -Wl,-Map,/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/DEBUG/PcdDxe.map,--whole-archive -Wl,-melf_x86_64,--oformat=elf64-x86-64,-pie -Wl,--fatal-warnings -Wl,-z,noexecstack -Wl,-z,notext -flto -Os -z common-page-size=0x1000 -Wl,--start-group,@/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/OUTPUT/static_library_files.lst,--end-group -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-bounds -include AutoGen.h -fno-common -fstack-protector -ffunction-sections -fdata-sections -DSTRING_ARRAY_NAME=PcdDxeStrings -mstack-protector-guard=global -m64 "-DEFIAPI=__attribute__((ms_abi))" -maccumulate-outgoing-args -mno-red-zone -Wno-address -mcmodel=small -fpie -fno-asynchronous-unwind-tables -Wno-address -fno-omit-frame-pointer -flto -DUSING_LTO -D DISABLE_NEW_DEPRECATED_INTERFACES  -Wl,--defsym=PECOFF_HEADER_SIZE=0x228 -Wl,--script=/work/edk2/BaseTools/Scripts/GccBase.lds -Wno-error
+Building ... /work/edk2/MdeModulePkg/Universal/PlatformDriOverrideDxe/PlatformDriOverrideDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/DisplayEngineDxe/DisplayEngineDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiCpuPkg/CpuDxe/CpuDxe.inf [X64]
+Building ... /work/edk2/MdeModulePkg/Universal/Disk/PartitionDxe/PartitionDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Core/RuntimeDxe/RuntimeDxe.inf [X64]
+"gcc" -MMD -MF /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/OUTPUT/AutoGen.obj.deps -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-bounds -include AutoGen.h -fno-common -fstack-protector -ffunction-sections -fdata-sections -DSTRING_ARRAY_NAME=CpuDxeStrings -mstack-protector-guard=global -m64 "-DEFIAPI=__attribute__((ms_abi))" -maccumulate-outgoing-args -mno-red-zone -Wno-address -mcmodel=small -fpie -fno-asynchronous-unwind-tables -Wno-address -fno-omit-frame-pointer -flto -DUSING_LTO -D DISABLE_NEW_DEPRECATED_INTERFACES  -c -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/OUTPUT/./AutoGen.obj -I/work/edk2/UefiCpuPkg/CpuDxe/X64 -I/work/edk2/UefiCpuPkg/CpuDxe -I/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/DEBUG -I/work/edk2/MdePkg -I/work/edk2/MdePkg/Include -I/work/edk2/MdePkg/Test/UnitTest/Include -I/work/edk2/MdePkg/Test/Mock/Include -I/work/edk2/MdePkg/Library/MipiSysTLib/mipisyst/library/include -I/work/edk2/MdePkg/Include/X64 -I/work/edk2/MdeModulePkg -I/work/edk2/MdeModulePkg/Test/Mock/Include -I/work/edk2/MdeModulePkg/Include -I/work/edk2/UefiCpuPkg -I/work/edk2/UefiCpuPkg/Include /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/DEBUG/AutoGen.c
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiPayloadPkg/GraphicsOutputDxe/GraphicsOutputDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Bus/Pci/PciHostBridgeDxe/PciHostBridgeDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/SecurityStubDxe/SecurityStubDxe.inf [X64]
+Building ... /work/edk2/UefiCpuPkg/CpuIo2Dxe/CpuIo2Dxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/Console/ConPlatformDxe/ConPlatformDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Bus/Scsi/ScsiBusDxe/ScsiBusDxe.inf [X64]
+rm -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/OUTPUT/CpuDxe.lib
+"gcc-ar" cr /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/OUTPUT/CpuDxe.lib  @/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/OUTPUT/object_files.lst
+Building ... /work/edk2/EmbeddedPkg/RealTimeClockRuntimeDxe/RealTimeClockRuntimeDxe.inf [X64]
+"gcc" -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/DEBUG/CpuDxe.dll -nostdlib -Wl,-n,-q,--gc-sections -z common-page-size=0x40 -Wl,--entry,_ModuleEntryPoint -u _ModuleEntryPoint -Wl,-Map,/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/DEBUG/CpuDxe.map,--whole-archive -Wl,-melf_x86_64,--oformat=elf64-x86-64,-pie -Wl,--fatal-warnings -Wl,-z,noexecstack -Wl,-z,notext -flto -Os -z common-page-size=0x1000 -Wl,--start-group,@/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/OUTPUT/static_library_files.lst,--end-group -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-bounds -include AutoGen.h -fno-common -fstack-protector -ffunction-sections -fdata-sections -DSTRING_ARRAY_NAME=CpuDxeStrings -mstack-protector-guard=global -m64 "-DEFIAPI=__attribute__((ms_abi))" -maccumulate-outgoing-args -mno-red-zone -Wno-address -mcmodel=small -fpie -fno-asynchronous-unwind-tables -Wno-address -fno-omit-frame-pointer -flto -DUSING_LTO -D DISABLE_NEW_DEPRECATED_INTERFACES  -Wl,--defsym=PECOFF_HEADER_SIZE=0x228 -Wl,--script=/work/edk2/BaseTools/Scripts/GccBase.lds -Wno-error
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/CapsuleRuntimeDxe/CapsuleRuntimeDxe.inf [X64]
+Building ... /work/edk2/MdeModulePkg/Bus/Ata/AtaAtapiPassThru/AtaAtapiPassThru.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Core/Dxe/DxeMain.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Bus/Isa/Ps2MouseDxe/Ps2MouseDxe.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Universal/Metronome/Metronome.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry.inf [X64]
+make: Nothing to be done for 'tbuild'.
+"gcc" -MMD -MF /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/OUTPUT/AutoGen.obj.deps -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-bounds -include AutoGen.h -fno-common -fstack-protector -ffunction-sections -fdata-sections -DSTRING_ARRAY_NAME=DxeCoreStrings -mstack-protector-guard=global -m64 "-DEFIAPI=__attribute__((ms_abi))" -maccumulate-outgoing-args -mno-red-zone -Wno-address -mcmodel=small -fpie -fno-asynchronous-unwind-tables -Wno-address -fno-omit-frame-pointer -flto -DUSING_LTO -D DISABLE_NEW_DEPRECATED_INTERFACES  -c -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/OUTPUT/./AutoGen.obj -I/work/edk2/MdeModulePkg/Core/Dxe/DxeMain -I/work/edk2/MdeModulePkg/Core/Dxe/Dispatcher -I/work/edk2/MdeModulePkg/Core/Dxe/Event -I/work/edk2/MdeModulePkg/Core/Dxe/FwVol -I/work/edk2/MdeModulePkg/Core/Dxe/FwVolBlock -I/work/edk2/MdeModulePkg/Core/Dxe/Mem -I/work/edk2/MdeModulePkg/Core/Dxe/Gcd -I/work/edk2/MdeModulePkg/Core/Dxe/Hand -I/work/edk2/MdeModulePkg/Core/Dxe/Library -I/work/edk2/MdeModulePkg/Core/Dxe/Misc -I/work/edk2/MdeModulePkg/Core/Dxe/Image -I/work/edk2/MdeModulePkg/Core/Dxe/SectionExtraction -I/work/edk2/MdeModulePkg/Core/Dxe -I/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/DEBUG -I/work/edk2/MdePkg -I/work/edk2/MdePkg/Include -I/work/edk2/MdePkg/Test/UnitTest/Include -I/work/edk2/MdePkg/Test/Mock/Include -I/work/edk2/MdePkg/Library/MipiSysTLib/mipisyst/library/include -I/work/edk2/MdePkg/Include/X64 -I/work/edk2/MdeModulePkg -I/work/edk2/MdeModulePkg/Include -I/work/edk2/MdeModulePkg/Test/Mock/Include -I/work/edk2/MdeModulePkg/Library/BrotliCustomDecompressLib/brotli/c/include -I/work/edk2/MdeModulePkg/Core/PrivateInclude /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/DEBUG/AutoGen.c
+"gcc" -MMD -MF /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/AutoGen.obj.deps -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-bounds -include AutoGen.h -fno-common -fstack-protector -ffunction-sections -fdata-sections -DSTRING_ARRAY_NAME=UniversalPayloadEntryStrings -mstack-protector-guard=global -m64 "-DEFIAPI=__attribute__((ms_abi))" -maccumulate-outgoing-args -mno-red-zone -Wno-address -mcmodel=small -fpie -fno-asynchronous-unwind-tables -Wno-address -fno-omit-frame-pointer -flto -DUSING_LTO -D DISABLE_NEW_DEPRECATED_INTERFACES  -c -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/./AutoGen.obj -I/work/edk2/UefiPayloadPkg/UefiPayloadEntry/X64 -I/work/edk2/UefiPayloadPkg/UefiPayloadEntry -I/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG -I/work/edk2/MdePkg -I/work/edk2/MdePkg/Include -I/work/edk2/MdePkg/Test/UnitTest/Include -I/work/edk2/MdePkg/Test/Mock/Include -I/work/edk2/MdePkg/Library/MipiSysTLib/mipisyst/library/include -I/work/edk2/MdePkg/Include/X64 -I/work/edk2/MdeModulePkg -I/work/edk2/MdeModulePkg/Test/Mock/Include -I/work/edk2/MdeModulePkg/Include -I/work/edk2/UefiCpuPkg -I/work/edk2/UefiCpuPkg/Include -I/work/edk2/UefiPayloadPkg -I/work/edk2/UefiPayloadPkg/Include /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/AutoGen.c
+rm -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/UniversalPayloadEntry.lib
+"gcc-ar" cr /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/UniversalPayloadEntry.lib  @/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/object_files.lst
+"gcc" -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.dll -nostdlib -Wl,-n,-q,--gc-sections -z common-page-size=0x40 -Wl,--entry,_ModuleEntryPoint -u _ModuleEntryPoint -Wl,-Map,/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.map,--whole-archive -Wl,-melf_x86_64,--oformat=elf64-x86-64,-pie -Wl,--fatal-warnings -Wl,-z,noexecstack -Wl,-z,notext -flto -Os -z common-page-size=0x1000 -z common-page-size=0x40 -Wl,--start-group,@/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/static_library_files.lst,--end-group -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-bounds -include AutoGen.h -fno-common -fstack-protector -ffunction-sections -fdata-sections -DSTRING_ARRAY_NAME=UniversalPayloadEntryStrings -mstack-protector-guard=global -m64 "-DEFIAPI=__attribute__((ms_abi))" -maccumulate-outgoing-args -mno-red-zone -Wno-address -mcmodel=small -fpie -fno-asynchronous-unwind-tables -Wno-address -fno-omit-frame-pointer -flto -DUSING_LTO -D DISABLE_NEW_DEPRECATED_INTERFACES   -Wl,--defsym=PECOFF_HEADER_SIZE=0x228 -Wl,--script=/work/edk2/BaseTools/Scripts/GccBase.lds -Wno-error
+rm -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/OUTPUT/DxeCore.lib
+"gcc-ar" cr /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/OUTPUT/DxeCore.lib  @/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/OUTPUT/object_files.lst
+"gcc" -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/DEBUG/DxeCore.dll -nostdlib -Wl,-n,-q,--gc-sections -z common-page-size=0x40 -Wl,--entry,_ModuleEntryPoint -u _ModuleEntryPoint -Wl,-Map,/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/DEBUG/DxeCore.map,--whole-archive -Wl,-melf_x86_64,--oformat=elf64-x86-64,-pie -Wl,--fatal-warnings -Wl,-z,noexecstack -Wl,-z,notext -flto -Os -z common-page-size=0x1000 -Wl,--start-group,@/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/OUTPUT/static_library_files.lst,--end-group -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-bounds -include AutoGen.h -fno-common -fstack-protector -ffunction-sections -fdata-sections -DSTRING_ARRAY_NAME=DxeCoreStrings -mstack-protector-guard=global -m64 "-DEFIAPI=__attribute__((ms_abi))" -maccumulate-outgoing-args -mno-red-zone -Wno-address -mcmodel=small -fpie -fno-asynchronous-unwind-tables -Wno-address -fno-omit-frame-pointer -flto -DUSING_LTO -D DISABLE_NEW_DEPRECATED_INTERFACES  -Wl,--defsym=PECOFF_HEADER_SIZE=0x228 -Wl,--script=/work/edk2/BaseTools/Scripts/GccBase.lds -Wno-error
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+lto-wrapper: warning: using serial compilation of 4 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+"objcopy"  /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/DEBUG/StatusCodeHandlerRuntimeDxe.dll
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/DEBUG/StatusCodeHandlerRuntimeDxe.dll /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/DEBUG/StatusCodeHandlerRuntimeDxe.debug
+"objcopy" --strip-unneeded -R .eh_frame /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/DEBUG/StatusCodeHandlerRuntimeDxe.dll
+"objcopy" --add-gnu-debuglink="/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/DEBUG/StatusCodeHandlerRuntimeDxe.debug" /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/DEBUG/StatusCodeHandlerRuntimeDxe.dll
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/DEBUG/StatusCodeHandlerRuntimeDxe.debug /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/StatusCodeHandlerRuntimeDxe.debug
+"GenFw" -e DXE_RUNTIME_DRIVER -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/OUTPUT/StatusCodeHandlerRuntimeDxe.efi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/DEBUG/StatusCodeHandlerRuntimeDxe.dll
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/OUTPUT/StatusCodeHandlerRuntimeDxe.efi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/DEBUG
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/OUTPUT/StatusCodeHandlerRuntimeDxe.efi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/StatusCodeHandlerRuntimeDxe.efi
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/DEBUG/*.map /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/OUTPUT
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/DEBUG/*.pdb /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/OUTPUT
+cp: cannot stat '/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/DEBUG/*.pdb': No such file or directory
+make: [GNUmakefile:388: /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/OUTPUT/StatusCodeHandlerRuntimeDxe.efi] Error 1 (ignored)
+test -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/OUTPUT/StatusCodeHandlerRuntimeDxe.map && cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/OUTPUT/StatusCodeHandlerRuntimeDxe.map /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/6C2004EF-4E0E-4BE4-B14C-340EB4AA5891StatusCodeHandlerRuntimeDxe/6C2004EF-4E0E-4BE4-B14C-340EB4AA5891.map
+test -e /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/OUTPUT/StatusCodeHandlerRuntimeDxe.efi && GenSec -s EFI_SECTION_PE32 -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/6C2004EF-4E0E-4BE4-B14C-340EB4AA5891StatusCodeHandlerRuntimeDxe/6C2004EF-4E0E-4BE4-B14C-340EB4AA5891SEC2.1.pe32 /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe/OUTPUT/StatusCodeHandlerRuntimeDxe.efi
+GenFfs -t EFI_FV_FILETYPE_DRIVER -g 6C2004EF-4E0E-4BE4-B14C-340EB4AA5891 -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/6C2004EF-4E0E-4BE4-B14C-340EB4AA5891StatusCodeHandlerRuntimeDxe/6C2004EF-4E0E-4BE4-B14C-340EB4AA5891.ffs -oi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/6C2004EF-4E0E-4BE4-B14C-340EB4AA5891StatusCodeHandlerRuntimeDxe/6C2004EF-4E0E-4BE4-B14C-340EB4AA5891SEC1.1.dpx -oi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/6C2004EF-4E0E-4BE4-B14C-340EB4AA5891StatusCodeHandlerRuntimeDxe/6C2004EF-4E0E-4BE4-B14C-340EB4AA5891SEC2.1.pe32 -oi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/6C2004EF-4E0E-4BE4-B14C-340EB4AA5891StatusCodeHandlerRuntimeDxe/6C2004EF-4E0E-4BE4-B14C-340EB4AA5891SEC3.ui -oi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/6C2004EF-4E0E-4BE4-B14C-340EB4AA5891StatusCodeHandlerRuntimeDxe/6C2004EF-4E0E-4BE4-B14C-340EB4AA5891SEC4.ver
+"objcopy"  /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/DEBUG/PcdDxe.dll
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/DEBUG/PcdDxe.dll /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/DEBUG/PcdDxe.debug
+"objcopy" --strip-unneeded -R .eh_frame /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/DEBUG/PcdDxe.dll
+"objcopy" --add-gnu-debuglink="/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/DEBUG/PcdDxe.debug" /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/DEBUG/PcdDxe.dll
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/DEBUG/PcdDxe.debug /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/PcdDxe.debug
+"GenFw" -e DXE_DRIVER -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/OUTPUT/PcdDxe.efi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/DEBUG/PcdDxe.dll
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/OUTPUT/PcdDxe.efi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/DEBUG
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/OUTPUT/PcdDxe.efi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/PcdDxe.efi
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/DEBUG/*.map /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/OUTPUT
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/DEBUG/*.pdb /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/OUTPUT
+cp: cannot stat '/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/DEBUG/*.pdb': No such file or directory
+make: [GNUmakefile:359: /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/OUTPUT/PcdDxe.efi] Error 1 (ignored)
+test -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/OUTPUT/PcdDxe.map && cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/OUTPUT/PcdDxe.map /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/80CF7257-87AB-47f9-A3FE-D50B76D89541PcdDxe/80CF7257-87AB-47f9-A3FE-D50B76D89541.map
+test -e /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/OUTPUT/DXEPcdDataBase.raw && GenSec -s EFI_SECTION_RAW -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/80CF7257-87AB-47f9-A3FE-D50B76D89541PcdDxe/DXEPcdDataBaseSec.raw /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/OUTPUT/DXEPcdDataBase.raw
+test -e /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/OUTPUT/PcdDxe.efi && GenSec -s EFI_SECTION_PE32 -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/80CF7257-87AB-47f9-A3FE-D50B76D89541PcdDxe/80CF7257-87AB-47f9-A3FE-D50B76D89541SEC2.1.pe32 /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Universal/PCD/Dxe/Pcd/OUTPUT/PcdDxe.efi
+GenFfs -t EFI_FV_FILETYPE_DRIVER -g 80CF7257-87AB-47f9-A3FE-D50B76D89541 -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/80CF7257-87AB-47f9-A3FE-D50B76D89541PcdDxe/80CF7257-87AB-47f9-A3FE-D50B76D89541.ffs -oi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/80CF7257-87AB-47f9-A3FE-D50B76D89541PcdDxe/DXEPcdDataBaseSec.raw -oi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/80CF7257-87AB-47f9-A3FE-D50B76D89541PcdDxe/80CF7257-87AB-47f9-A3FE-D50B76D89541SEC1.1.dpx -oi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/80CF7257-87AB-47f9-A3FE-D50B76D89541PcdDxe/80CF7257-87AB-47f9-A3FE-D50B76D89541SEC2.1.pe32 -oi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/80CF7257-87AB-47f9-A3FE-D50B76D89541PcdDxe/80CF7257-87AB-47f9-A3FE-D50B76D89541SEC3.ui -oi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/80CF7257-87AB-47f9-A3FE-D50B76D89541PcdDxe/80CF7257-87AB-47f9-A3FE-D50B76D89541SEC4.ver
+"objcopy"  /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.dll
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.dll /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.debug
+"objcopy" --strip-unneeded -R .eh_frame /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.dll
+"objcopy" --add-gnu-debuglink="/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.debug" /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.dll
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.debug /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UniversalPayloadEntry.debug
+"GenFw" -e SEC -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/UniversalPayloadEntry.efi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.dll
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/UniversalPayloadEntry.efi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/UniversalPayloadEntry.efi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UniversalPayloadEntry.efi
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/*.map /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/*.pdb /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT
+cp: cannot stat '/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/*.pdb': No such file or directory
+make: [GNUmakefile:404: /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/UniversalPayloadEntry.efi] Error 1 (ignored)
+"objcopy"  /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/DEBUG/CpuDxe.dll
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/DEBUG/CpuDxe.dll /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/DEBUG/CpuDxe.debug
+"objcopy" --strip-unneeded -R .eh_frame /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/DEBUG/CpuDxe.dll
+"objcopy" --add-gnu-debuglink="/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/DEBUG/CpuDxe.debug" /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/DEBUG/CpuDxe.dll
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/DEBUG/CpuDxe.debug /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/CpuDxe.debug
+"GenFw" -e DXE_DRIVER -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/OUTPUT/CpuDxe.efi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/DEBUG/CpuDxe.dll
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/OUTPUT/CpuDxe.efi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/DEBUG
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/OUTPUT/CpuDxe.efi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/CpuDxe.efi
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/DEBUG/*.map /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/OUTPUT
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/DEBUG/*.pdb /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/OUTPUT
+cp: cannot stat '/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/DEBUG/*.pdb': No such file or directory
+make: [GNUmakefile:447: /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/OUTPUT/CpuDxe.efi] Error 1 (ignored)
+test -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/OUTPUT/CpuDxe.map && cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/OUTPUT/CpuDxe.map /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/1A1E4886-9517-440e-9FDE-3BE44CEE2136CpuDxe/1A1E4886-9517-440e-9FDE-3BE44CEE2136.map
+test -e /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/OUTPUT/CpuDxe.efi && GenSec -s EFI_SECTION_PE32 -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/1A1E4886-9517-440e-9FDE-3BE44CEE2136CpuDxe/1A1E4886-9517-440e-9FDE-3BE44CEE2136SEC2.1.pe32 /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/UefiCpuPkg/CpuDxe/CpuDxe/OUTPUT/CpuDxe.efi
+GenFfs -t EFI_FV_FILETYPE_DRIVER -g 1A1E4886-9517-440e-9FDE-3BE44CEE2136 -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/1A1E4886-9517-440e-9FDE-3BE44CEE2136CpuDxe/1A1E4886-9517-440e-9FDE-3BE44CEE2136.ffs -oi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/1A1E4886-9517-440e-9FDE-3BE44CEE2136CpuDxe/1A1E4886-9517-440e-9FDE-3BE44CEE2136SEC1.1.dpx -oi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/1A1E4886-9517-440e-9FDE-3BE44CEE2136CpuDxe/1A1E4886-9517-440e-9FDE-3BE44CEE2136SEC2.1.pe32 -oi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/1A1E4886-9517-440e-9FDE-3BE44CEE2136CpuDxe/1A1E4886-9517-440e-9FDE-3BE44CEE2136SEC3.ui -oi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/1A1E4886-9517-440e-9FDE-3BE44CEE2136CpuDxe/1A1E4886-9517-440e-9FDE-3BE44CEE2136SEC4.ver
+"objcopy"  /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/DEBUG/DxeCore.dll
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/DEBUG/DxeCore.dll /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/DEBUG/DxeCore.debug
+"objcopy" --strip-unneeded -R .eh_frame /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/DEBUG/DxeCore.dll
+"objcopy" --add-gnu-debuglink="/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/DEBUG/DxeCore.debug" /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/DEBUG/DxeCore.dll
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/DEBUG/DxeCore.debug /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/DxeCore.debug
+"GenFw" -e DXE_CORE -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/OUTPUT/DxeCore.efi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/DEBUG/DxeCore.dll
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/OUTPUT/DxeCore.efi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/DEBUG
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/OUTPUT/DxeCore.efi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/DxeCore.efi
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/DEBUG/*.map /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/OUTPUT
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/DEBUG/*.pdb /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/OUTPUT
+cp: cannot stat '/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/DEBUG/*.pdb': No such file or directory
+make: [GNUmakefile:614: /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/OUTPUT/DxeCore.efi] Error 1 (ignored)
+test -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/OUTPUT/DxeCore.map && cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/OUTPUT/DxeCore.map /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/D6A2CB7F-6A18-4e2f-B43B-9920A733700ADxeCore/D6A2CB7F-6A18-4e2f-B43B-9920A733700A.map
+test -e /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/OUTPUT/DxeCore.efi && GenSec -s EFI_SECTION_PE32 -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/D6A2CB7F-6A18-4e2f-B43B-9920A733700ADxeCore/D6A2CB7F-6A18-4e2f-B43B-9920A733700ASEC1.1.pe32 /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/X64/MdeModulePkg/Core/Dxe/DxeMain/OUTPUT/DxeCore.efi
+GenFfs -t EFI_FV_FILETYPE_DXE_CORE -g D6A2CB7F-6A18-4e2f-B43B-9920A733700A -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/D6A2CB7F-6A18-4e2f-B43B-9920A733700ADxeCore/D6A2CB7F-6A18-4e2f-B43B-9920A733700A.ffs -oi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/D6A2CB7F-6A18-4e2f-B43B-9920A733700ADxeCore/D6A2CB7F-6A18-4e2f-B43B-9920A733700ASEC1.1.pe32 -oi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/D6A2CB7F-6A18-4e2f-B43B-9920A733700ADxeCore/D6A2CB7F-6A18-4e2f-B43B-9920A733700ASEC2.ui -oi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Ffs/D6A2CB7F-6A18-4e2f-B43B-9920A733700ADxeCore/D6A2CB7F-6A18-4e2f-B43B-9920A733700ASEC3.ver
+
+Fd File Name:UEFIPAYLOAD (/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/UEFIPAYLOAD.fd)
+
+Generate Region at Offset 0x0
+Region Size = 0x700000
+Region Name = FV
+
+Generating PLDFV FV
+
+Generating DXEFV FV
+#####
+Generating DXEFV FV
+####
+Generating BDSFV FV
+
+GUID cross reference file can be found at /work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/Guid.xref
+
+FV Space Information
+PLDFV [51%Full] 7340032 (0x700000) total, 3805344 (0x3a10a0) used, 3534688 (0x35ef60) free
+BDSFV [99%Full] 405504 (0x63000) total, 401920 (0x62200) used, 3584 (0xe00) free
+DXEFV [99%Full] 3805184 (0x3a1000) total, 3803840 (0x3a0ac0) used, 1344 (0x540) free
+Build report can be found at /work/edk2/Build/UefiPayloadPkgX64/UefiUniversalPayload.txt
+
+- Done -
+Build end time: 15:54:02, Nov.14 2026
+Build total time: 00:00:14
+
+build -p UefiPayloadPkg/UefiPayloadPkg.dsc -b DEBUG -a X64 -m UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry.inf -t CLANGDWARF -y /work/edk2/Build/UefiPayloadPkgX64/UefiUniversalPayloadEntry.txt  -D BUILD_ARCH=X64 -D UNIVERSAL_PAYLOAD=TRUE -D PS4=TRUE -D PS4_FB_DEBUG=TRUE -D MAX_LOGICAL_PROCESSORS=1 -D TIMER_SUPPORT=LAPIC -D RAM_DISK_ENABLE=TRUE -D SERIAL_DRIVER_ENABLE=FALSE -D DISABLE_SERIAL_TERMINAL=TRUE -D PS4_LOG_LEVEL=0x80000042 -D UNIVERSAL_PAYLOAD_FORMAT=ELF
+Build environment: Linux-7.3.3-1-cachyos-x86_64-with-glibc2.39
+Build start time: 15:53:47, Nov.14 2026
+
+WORKSPACE        = /work/edk2
+PACKAGES_PATH    = /work/edk2:/work
+EDK_TOOLS_PATH   = /work/edk2/BaseTools
+CONF_PATH        = /work/edk2/Conf
+PYTHON_COMMAND   = python3
+
+
+Architecture(s)  = X64
+Build target     = DEBUG
+
+Processing meta-data .Toolchain        = CLANGDWARF
+
+Active Platform          = /work/edk2/UefiPayloadPkg/UefiPayloadPkg.dsc
+Active Module            = /work/edk2/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry.inf
+. done!
+Generating code . done!
+Generating makefile . done!
+Building ... /work/edk2/UefiPayloadPkg/Library/PayloadEntryMemoryAllocationLib/PayloadEntryMemoryAllocationLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiCpuPkg/Library/BaseArchSupportLib/BaseArchSupportLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/StackCheckLibNull/StackCheckLibNull.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdeModulePkg/Library/HobPrintLib/HobPrintLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BaseCpuLib/BaseCpuLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BasePeCoffLib/BasePeCoffLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BasePeCoffExtraActionLibNull/BasePeCoffExtraActionLibNull.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BaseSafeIntLib/BaseSafeIntLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BaseDebugLibSerialPort/BaseDebugLibSerialPort.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/Ps4Pkg/Library/Ps4FbSerialPortLib/Ps4FbSerialPortLib.inf [X64]
+"clang"  -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-bounds -include AutoGen.h -fno-common -fstack-protector -ffunction-sections -fdata-sections -DSTRING_ARRAY_NAME=Ps4FbSerialPortLibStrings -Wno-parentheses-equality -Wno-empty-body -Wno-varargs -Wno-unknown-warning-option -Wno-unaligned-access -fno-stack-protector -mms-bitfields -Wno-address -Wno-shift-negative-value -Wno-unknown-pragmas -Wno-incompatible-library-redeclaration -fno-asynchronous-unwind-tables -msoft-float -mno-implicit-float -ftrap-function=undefined_behavior_has_been_optimized_away_by_clang -funsigned-char -fno-ms-extensions -Wno-null-dereference -m64 "-DEFIAPI=__attribute__((ms_abi))" -mno-red-zone -mcmodel=small -fpie -fdirect-access-external-data -Oz -flto -target x86_64-pc-linux-gnu -g -funwind-tables -D DISABLE_NEW_DEPRECATED_INTERFACES  -c -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/Ps4Pkg/Library/Ps4FbSerialPortLib/Ps4FbSerialPortLib/OUTPUT/./Ps4FbSerialPortLib.obj -I/work/Ps4Pkg/Library/Ps4FbSerialPortLib -I/work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/Ps4Pkg/Library/Ps4FbSerialPortLib/Ps4FbSerialPortLib/DEBUG -I/work/edk2/MdePkg -I/work/edk2/MdePkg/Include -I/work/edk2/MdePkg/Test/UnitTest/Include -I/work/edk2/MdePkg/Test/Mock/Include -I/work/edk2/MdePkg/Library/MipiSysTLib/mipisyst/library/include -I/work/edk2/MdePkg/Include/X64 -I/work/Ps4Pkg -I/work/Ps4Pkg/Include /work/Ps4Pkg/Library/Ps4FbSerialPortLib/Ps4FbSerialPortLib.c
+Building ... /work/edk2/MdePkg/Library/BasePrintLib/BasePrintLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiPayloadPkg/Library/DebugPrintErrorLevelLibHob/DebugPrintErrorLevelLibHob.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BaseIoLibIntrinsic/BaseIoLibIntrinsic.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/Ps4Pkg/Library/Ps4ReturnLib/Ps4ReturnLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BaseMemoryLibRepStr/BaseMemoryLibRepStr.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BaseLib/BaseLib.inf [X64]
+rm -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/Ps4Pkg/Library/Ps4FbSerialPortLib/Ps4FbSerialPortLib/OUTPUT/Ps4FbSerialPortLib.lib
+"llvm-ar" cr /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/Ps4Pkg/Library/Ps4FbSerialPortLib/Ps4FbSerialPortLib/OUTPUT/Ps4FbSerialPortLib.lib  @/work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/Ps4Pkg/Library/Ps4FbSerialPortLib/Ps4FbSerialPortLib/OUTPUT/object_files.lst
+Building ... /work/edk2/UefiPayloadPkg/Library/PayloadEntryHobLib/HobLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiPayloadPkg/Library/PayloadEntryHelperLib/PayloadEntryHelperLib.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/RegisterFilterLibNull/RegisterFilterLibNull.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/MdePkg/Library/BasePcdLibNull/BasePcdLibNull.inf [X64]
+make: Nothing to be done for 'tbuild'.
+Building ... /work/edk2/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry.inf [X64]
+"clang"  -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-bounds -include AutoGen.h -fno-common -fstack-protector -ffunction-sections -fdata-sections -DSTRING_ARRAY_NAME=UniversalPayloadEntryStrings -Wno-parentheses-equality -Wno-empty-body -Wno-varargs -Wno-unknown-warning-option -Wno-unaligned-access -fno-stack-protector -mms-bitfields -Wno-address -Wno-shift-negative-value -Wno-unknown-pragmas -Wno-incompatible-library-redeclaration -fno-asynchronous-unwind-tables -msoft-float -mno-implicit-float -ftrap-function=undefined_behavior_has_been_optimized_away_by_clang -funsigned-char -fno-ms-extensions -Wno-null-dereference -m64 "-DEFIAPI=__attribute__((ms_abi))" -mno-red-zone -mcmodel=small -fpie -fdirect-access-external-data -Oz -flto -target x86_64-pc-linux-gnu -g -funwind-tables -D DISABLE_NEW_DEPRECATED_INTERFACES  -c -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/./AutoGen.obj -I/work/edk2/UefiPayloadPkg/UefiPayloadEntry/X64 -I/work/edk2/UefiPayloadPkg/UefiPayloadEntry -I/work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG -I/work/edk2/MdePkg -I/work/edk2/MdePkg/Include -I/work/edk2/MdePkg/Test/UnitTest/Include -I/work/edk2/MdePkg/Test/Mock/Include -I/work/edk2/MdePkg/Library/MipiSysTLib/mipisyst/library/include -I/work/edk2/MdePkg/Include/X64 -I/work/edk2/MdeModulePkg -I/work/edk2/MdeModulePkg/Test/Mock/Include -I/work/edk2/MdeModulePkg/Include -I/work/edk2/UefiCpuPkg -I/work/edk2/UefiCpuPkg/Include -I/work/edk2/UefiPayloadPkg -I/work/edk2/UefiPayloadPkg/Include /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/AutoGen.c
+rm -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/UniversalPayloadEntry.lib
+"llvm-ar" cr /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/UniversalPayloadEntry.lib  @/work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/object_files.lst
+"clang" -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.dll -target x86_64-pc-linux-gnu -nostdlib -Wl,-q,--gc-sections -Wl,-z,notext -Wl,--entry,_ModuleEntryPoint -u _ModuleEntryPoint -Wl,-Map,/work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.map,--whole-archive -flto -Wl,-O3 -Wl,-melf_x86_64 -Wl,--oformat,elf64-x86-64 -Wl,-pie -mcmodel=small -Wl,--apply-dynamic-relocs -z common-page-size=0x1000 -z common-page-size=0x40 -Wl,--start-group,@/work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/static_library_files.lst,--end-group -g -Os -fshort-wchar -fno-builtin -fno-strict-aliasing -Wall -Werror -Wno-array-bounds -include AutoGen.h -fno-common -fstack-protector -ffunction-sections -fdata-sections -DSTRING_ARRAY_NAME=UniversalPayloadEntryStrings -Wno-parentheses-equality -Wno-empty-body -Wno-varargs -Wno-unknown-warning-option -Wno-unaligned-access -fno-stack-protector -mms-bitfields -Wno-address -Wno-shift-negative-value -Wno-unknown-pragmas -Wno-incompatible-library-redeclaration -fno-asynchronous-unwind-tables -msoft-float -mno-implicit-float -ftrap-function=undefined_behavior_has_been_optimized_away_by_clang -funsigned-char -fno-ms-extensions -Wno-null-dereference -m64 "-DEFIAPI=__attribute__((ms_abi))" -mno-red-zone -mcmodel=small -fpie -fdirect-access-external-data -Oz -flto -target x86_64-pc-linux-gnu -g -funwind-tables -D DISABLE_NEW_DEPRECATED_INTERFACES   -Wl,--defsym=PECOFF_HEADER_SIZE=0x228 -Wl,--script=/work/edk2/BaseTools/Scripts/GccBase.lds -O3 -fuse-ld=lld
+"llvm-objcopy"  /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.dll
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.dll /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.debug
+"llvm-objcopy" --strip-unneeded -R .eh_frame /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.dll
+"llvm-objcopy" --add-gnu-debuglink="/work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.debug" /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.dll
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.debug /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UniversalPayloadEntry.debug
+"GenFw" -e SEC -o /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/UniversalPayloadEntry.efi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/UniversalPayloadEntry.dll
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/UniversalPayloadEntry.efi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/UniversalPayloadEntry.efi /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UniversalPayloadEntry.efi
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/*.map /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT
+cp -p -f /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/*.pdb /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT
+cp: cannot stat '/work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/DEBUG/*.pdb': No such file or directory
+make: [GNUmakefile:394: /work/edk2/Build/UefiPayloadPkgX64/DEBUG_CLANGDWARF/X64/UefiPayloadPkg/UefiPayloadEntry/UniversalPayloadEntry/OUTPUT/UniversalPayloadEntry.efi] Error 1 (ignored)
+Build report can be found at /work/edk2/Build/UefiPayloadPkgX64/UefiUniversalPayloadEntry.txt
+
+- Done -
+Build end time: 15:54:06, Nov.14 2026
+Build total time: 00:00:04
+
+sync text segment and section:
+PHdrs[0].p_offset 100
+PHdrs[0].p_paddr 240
+sync dynamic segment and section:
+PHdrs[2].p_offset 8880
+PHdrs[2].p_paddr 99b8
+sync data segment and section:
+PHdrs[1].p_offset 8300
+PHdrs[1].p_paddr 8440
+[92mPatch uefi_fv=/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/DXEFV.Fv into /work/edk2/Build/UefiPayloadPkgX64/UniversalPayload.elf[0m
+sync text segment and section:
+PHdrs[0].p_offset 100
+PHdrs[0].p_paddr 240
+sync dynamic segment and section:
+PHdrs[2].p_offset 8880
+PHdrs[2].p_paddr 99b8
+sync data segment and section:
+PHdrs[1].p_offset 8300
+PHdrs[1].p_paddr 8440
+[92mPatch bds_fv=/work/edk2/Build/UefiPayloadPkgX64/DEBUG_GCC/FV/BDSFV.Fv into /work/edk2/Build/UefiPayloadPkgX64/UniversalPayload.elf[0m
+sync text segment and section:
+PHdrs[0].p_offset 100
+PHdrs[0].p_paddr 240
+sync dynamic segment and section:
+PHdrs[2].p_offset 8880
+PHdrs[2].p_paddr 99b8
+sync data segment and section:
+PHdrs[1].p_offset 8300
+PHdrs[1].p_paddr 8440
+
+Successfully build Universal Payload

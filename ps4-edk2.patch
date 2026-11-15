@@ -1,0 +1,229 @@
+diff --git a/MdeModulePkg/Bus/Pci/PciBusDxe/PciEnumeratorSupport.c b/MdeModulePkg/Bus/Pci/PciBusDxe/PciEnumeratorSupport.c
+index ae94462..6547e89 100644
+--- a/MdeModulePkg/Bus/Pci/PciBusDxe/PciEnumeratorSupport.c
++++ b/MdeModulePkg/Bus/Pci/PciBusDxe/PciEnumeratorSupport.c
+@@ -100,6 +100,17 @@ PciDevicePresent (
+   //
+   // Check for valid device (not absent and not CRS)
+   //
++#ifdef PS4_SKIP_PHANTOM_SONY_PCI
++  //
++  // PS4-PATCH: the Sony southbridge (Aeolia/Belize/Baikal) lives at 00:14.x but also answers
++  // config reads for every unclaimed device/function on bus 0. A Sony vendor ID anywhere on
++  // bus 0 other than device 0x14 is such an alias, not a device.
++  //
++  if ((Bus == 0) && (Device != 0x14) && ((Pci->Hdr).VendorId == 0x104D)) {
++    return EFI_NOT_FOUND;
++  }
++
++#endif
+   if (((Pci->Hdr).VendorId != PCI_VENDOR_ID_NONE) && ((Pci->Hdr).VendorId != PCI_VENDOR_ID_CRS)) {
+     //
+     // Valid device found - read the entire config header
+diff --git a/UefiCpuPkg/Library/MpInitLib/MpLib.c b/UefiCpuPkg/Library/MpInitLib/MpLib.c
+index 59b3c21..f5b5b39 100644
+--- a/UefiCpuPkg/Library/MpInitLib/MpLib.c
++++ b/UefiCpuPkg/Library/MpInitLib/MpLib.c
+@@ -1301,7 +1301,13 @@ WakeUpAP (
+       }
+     }
+ 
+-    if (ResetVectorRequired) {
++    //
++    // With no APs registered (CpuCount == 1 after enumeration, e.g. when
++    // PcdCpuMaxLogicalProcessorNumber is 1 on a multi-core part), an
++    // all-excluding-self INIT-SIPI-SIPI would start every physical AP on a
++    // vector nobody waits for; they then run off and fault. Send nothing.
++    //
++    if (ResetVectorRequired && ((CpuMpData->CpuCount > 1) || (CpuMpData->InitFlag == ApInitConfig))) {
+       //
+       // For SEV-ES and SEV-SNP, the initial AP boot address will be defined by
+       // PcdSevEsWorkAreaBase. The Segment/Rip must be the jump address
+diff --git a/UefiPayloadPkg/GraphicsOutputDxe/GraphicsOutput.c b/UefiPayloadPkg/GraphicsOutputDxe/GraphicsOutput.c
+index 39ad03f..978daa2 100644
+--- a/UefiPayloadPkg/GraphicsOutputDxe/GraphicsOutput.c
++++ b/UefiPayloadPkg/GraphicsOutputDxe/GraphicsOutput.c
+@@ -450,6 +450,9 @@ GraphicsOutputDriverBindingStart (
+         Status = EFI_UNSUPPORTED;
+       } else {
+         DEBUG ((DEBUG_INFO, "[%a]: ... matched!\n", gEfiCallerBaseName));
++        // PS4-PATCH: the PS4 scanout is in the VRAM carve-out, outside every GPU BAR;
++        // trust the framebuffer base the boot loader put in the GraphicsInfo HOB.
++        FrameBufferBase = GraphicsInfo->FrameBufferBase;
+       }
+     }
+   }
+diff --git a/UefiPayloadPkg/UefiPayloadPkg.dsc b/UefiPayloadPkg/UefiPayloadPkg.dsc
+index 34fb690..b37ea39 100644
+--- a/UefiPayloadPkg/UefiPayloadPkg.dsc
++++ b/UefiPayloadPkg/UefiPayloadPkg.dsc
+@@ -31,6 +31,12 @@
+   PCD_DYNAMIC_AS_DYNAMICEX            = TRUE
+ 
+   DEFINE SOURCE_DEBUG_ENABLE          = FALSE
++  # PS4-PATCH: PS4 platform (Ps4Pkg) and framebuffer debug console
++  DEFINE PS4                          = FALSE
++  DEFINE PS4_FB_DEBUG                 = FALSE
++  DEFINE PS4_QEMU                     = FALSE
++  DEFINE PS4_LOG_LEVEL                = 0x80000042
++  DEFINE PS4_LAPIC_TIMER_HZ           = 99604000
+   DEFINE PS2_KEYBOARD_ENABLE          = FALSE
+   DEFINE RAM_DISK_ENABLE              = FALSE
+   DEFINE SIO_BUS_ENABLE               = FALSE
+@@ -319,13 +325,19 @@
+   BootLogoLib|MdeModulePkg/Library/BootLogoLib/BootLogoLib.inf
+   CustomizedDisplayLib|MdeModulePkg/Library/CustomizedDisplayLib/CustomizedDisplayLib.inf
+   FrameBufferBltLib|MdeModulePkg/Library/FrameBufferBltLib/FrameBufferBltLib.inf
++!if $(PS4) == TRUE
++  ResetSystemLib|Ps4Pkg/Library/Ps4ResetSystemLib/Ps4ResetSystemLib.inf
++!else
+   ResetSystemLib|UefiPayloadPkg/Library/ResetSystemLib/ResetSystemLib.inf
++!endif
+ !if $(USE_CBMEM_FOR_CONSOLE) == TRUE
+   SerialPortLib|UefiPayloadPkg/Library/CbSerialPortLib/CbSerialPortLib.inf
+   PlatformHookLib|MdeModulePkg/Library/BasePlatformHookLibNull/BasePlatformHookLibNull.inf
+ !else
+   !if $(MULTIPLE_DEBUG_PORT_SUPPORT) == TRUE
+     SerialPortLib|UefiPayloadPkg/Library/BaseSerialPortLibHob/DxeBaseSerialPortLibHob.inf
++  !elseif $(PS4_FB_DEBUG) == TRUE
++    SerialPortLib|Ps4Pkg/Library/Ps4FbSerialPortLib/Ps4FbSerialPortLib.inf
+   !else
+     SerialPortLib|MdeModulePkg/Library/BaseSerialPortLib16550/BaseSerialPortLib16550.inf
+   !endif
+@@ -416,7 +428,10 @@
+   LocalApicLib|UefiCpuPkg/Library/BaseXApicX2ApicLib/BaseXApicX2ApicLib.inf
+   MicrocodeLib|UefiCpuPkg/Library/MicrocodeLib/MicrocodeLib.inf
+   IoApicLib|PcAtChipsetPkg/Library/BaseIoApicLib/BaseIoApicLib.inf
+-!if $(CPU_TIMER_LIB_ENABLE) == TRUE && $(UNIVERSAL_PAYLOAD) == TRUE
++!if $(PS4) == TRUE
++  Ps4ReturnLib|Ps4Pkg/Library/Ps4ReturnLib/Ps4ReturnLib.inf
++  TimerLib|Ps4Pkg/Library/Ps4TscTimerLib/Ps4TscTimerLib.inf
++!elseif $(CPU_TIMER_LIB_ENABLE) == TRUE && $(UNIVERSAL_PAYLOAD) == TRUE
+   TimerLib|UefiCpuPkg/Library/CpuTimerLib/BaseCpuTimerLib.inf
+ !else
+   TimerLib|UefiPayloadPkg/Library/AcpiTimerLib/AcpiTimerLib.inf
+@@ -598,6 +613,9 @@
+   gUefiCpuPkgTokenSpaceGuid.PcdCpuSmmEnableBspElection|FALSE
+ 
+ [PcdsFixedAtBuild]
++!if $(PS4_QEMU) == TRUE
++  gPs4TokenSpaceGuid.PcdPs4DebugPortE9|TRUE
++!endif
+   gEfiMdePkgTokenSpaceGuid.PcdHardwareErrorRecordLevel|1
+   gEfiMdeModulePkgTokenSpaceGuid.PcdMaxVariableSize|0x10000
+   gEfiMdeModulePkgTokenSpaceGuid.PcdMaxHardwareErrorVariableSize|0x8000
+@@ -729,8 +747,19 @@
+ 
+ [PcdsPatchableInModule.common]
+   gEfiMdeModulePkgTokenSpaceGuid.PcdBootManagerMenuFile|{ 0x21, 0xaa, 0x2c, 0x46, 0x14, 0x76, 0x03, 0x45, 0x83, 0x6e, 0x8a, 0xb6, 0xf4, 0x66, 0x23, 0x31 }
++!if $(PS4_FB_DEBUG) == TRUE
++  # PS4: keep error codes (bit 1) and DEBUG() text (bit 2), drop progress codes (bit 0).
++  gEfiMdePkgTokenSpaceGuid.PcdReportStatusCodePropertyMask|0x6
++!else
+   gEfiMdePkgTokenSpaceGuid.PcdReportStatusCodePropertyMask|0x7
++!endif
++!if $(PS4_FB_DEBUG) == TRUE
++  # PS4: the framebuffer console is small - errors and warnings only, except the modules
++  # under investigation (their components set PcdDebugPrintErrorLevel themselves).
++  gEfiMdePkgTokenSpaceGuid.PcdDebugPrintErrorLevel|$(PS4_LOG_LEVEL)
++!else
+   gEfiMdePkgTokenSpaceGuid.PcdDebugPrintErrorLevel|0x8000004F
++!endif
+ !if $(USE_CBMEM_FOR_CONSOLE) == FALSE
+   !if $(SOURCE_DEBUG_ENABLE)
+     gEfiMdePkgTokenSpaceGuid.PcdDebugPropertyMask|0x17
+@@ -796,7 +825,9 @@
+   gUefiCpuPkgTokenSpaceGuid.PcdCpuApLoopMode|1
+   gUefiCpuPkgTokenSpaceGuid.PcdCpuMicrocodePatchAddress|0x0
+   gUefiCpuPkgTokenSpaceGuid.PcdCpuMicrocodePatchRegionSize|0x0
+-!if ($(TARGET) == DEBUG || $(USE_CBMEM_FOR_CONSOLE) == TRUE)
++!if $(PS4_FB_DEBUG) == TRUE
++  gEfiMdeModulePkgTokenSpaceGuid.PcdStatusCodeUseSerial|TRUE
++!elseif ($(TARGET) == DEBUG || $(USE_CBMEM_FOR_CONSOLE) == TRUE)
+   gEfiMdeModulePkgTokenSpaceGuid.PcdStatusCodeUseSerial|TRUE
+ !else
+   gEfiMdeModulePkgTokenSpaceGuid.PcdStatusCodeUseSerial|FALSE
+@@ -839,10 +870,15 @@
+   gEfiMdeModulePkgTokenSpaceGuid.PcdTestKeyUsed|FALSE
+   gUefiCpuPkgTokenSpaceGuid.PcdSevEsIsEnabled|0
+   gEfiMdeModulePkgTokenSpaceGuid.PcdPciDisableBusEnumeration|TRUE
++!if $(PS4) == TRUE
++  gEfiMdePkgTokenSpaceGuid.PcdFSBClock|$(PS4_LAPIC_TIMER_HZ)
++!endif
+ 
+ [PcdsDynamicExDefault.IA32, PcdsDynamicExDefault.X64]
++!if $(PS4) == FALSE
+   gPcAtChipsetPkgTokenSpaceGuid.PcdRtcIndexRegister|$(RTC_INDEX_REGISTER)
+   gPcAtChipsetPkgTokenSpaceGuid.PcdRtcTargetRegister|$(RTC_TARGET_REGISTER)
++!endif
+ 
+   gEfiMdePkgTokenSpaceGuid.PcdUartDefaultBaudRate|$(UART_DEFAULT_BAUD_RATE)
+   gEfiMdePkgTokenSpaceGuid.PcdUartDefaultDataBits|$(UART_DEFAULT_DATA_BITS)
+@@ -1019,7 +1055,18 @@
+ !if $(DISABLE_RESET_SYSTEM) == FALSE
+   MdeModulePkg/Universal/ResetSystemRuntimeDxe/ResetSystemRuntimeDxe.inf
+ !endif
++!if $(PS4) == TRUE
++  # PS4: no CMOS RTC at 0x70/0x71 (the clock is Aeolia subfunction 13); software clock for now.
++  Ps4Pkg/Ps4ReturnDxe/Ps4ReturnDxe.inf
++  Ps4Pkg/Ps4RamDiskDxe/Ps4RamDiskDxe.inf
++  EmbeddedPkg/RealTimeClockRuntimeDxe/RealTimeClockRuntimeDxe.inf {
++    <LibraryClasses>
++      RealTimeClockLib|EmbeddedPkg/Library/VirtualRealTimeClockLib/VirtualRealTimeClockLib.inf
++      TimeBaseLib|EmbeddedPkg/Library/TimeBaseLib/TimeBaseLib.inf
++  }
++!else
+   PcAtChipsetPkg/PcatRealTimeClockRuntimeDxe/PcatRealTimeClockRuntimeDxe.inf
++!endif
+ !if $(EMU_VARIABLE_ENABLE) == TRUE
+   MdeModulePkg/Universal/Variable/RuntimeDxe/VariableRuntimeDxe.inf
+ !endif
+@@ -1065,8 +1112,17 @@
+   #
+   # PCI Support
+   #
+-  MdeModulePkg/Bus/Pci/PciBusDxe/PciBusDxe.inf
++  MdeModulePkg/Bus/Pci/PciBusDxe/PciBusDxe.inf {
++    <PcdsPatchableInModule>
++      gEfiMdePkgTokenSpaceGuid.PcdDebugPrintErrorLevel|0x80000042
++!if $(PS4) == TRUE
++    <BuildOptions>
++      GCC:*_*_*_CC_FLAGS = -DPS4_SKIP_PHANTOM_SONY_PCI
++!endif
++  }
+   MdeModulePkg/Bus/Pci/PciHostBridgeDxe/PciHostBridgeDxe.inf {
++    <PcdsPatchableInModule>
++      gEfiMdePkgTokenSpaceGuid.PcdDebugPrintErrorLevel|0x80000042
+     <LibraryClasses>
+       PciHostBridgeLib|UefiPayloadPkg/Library/PciHostBridgeLib/PciHostBridgeLib.inf
+   }
+@@ -1144,7 +1200,10 @@
+ !if $(DISABLE_SERIAL_TERMINAL) == FALSE
+   MdeModulePkg/Universal/Console/TerminalDxe/TerminalDxe.inf
+ !endif
+-  UefiPayloadPkg/GraphicsOutputDxe/GraphicsOutputDxe.inf
++  UefiPayloadPkg/GraphicsOutputDxe/GraphicsOutputDxe.inf {
++    <PcdsPatchableInModule>
++      gEfiMdePkgTokenSpaceGuid.PcdDebugPrintErrorLevel|0x80000042
++  }
+ !if $(PERFORMANCE_MEASUREMENT_ENABLE)
+   MdeModulePkg/Universal/Acpi/FirmwarePerformanceDataTableDxe/FirmwarePerformanceDxe.inf
+ !endif
+diff --git a/UefiPayloadPkg/UefiPayloadPkg.fdf b/UefiPayloadPkg/UefiPayloadPkg.fdf
+index 28afae7..f5a645c 100644
+--- a/UefiPayloadPkg/UefiPayloadPkg.fdf
++++ b/UefiPayloadPkg/UefiPayloadPkg.fdf
+@@ -157,7 +157,13 @@ INF MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntime
+ !if "X64" IN "$(ARCH)"
+   INF UefiCpuPkg/CpuDxe/CpuDxe.inf
+   INF MdeModulePkg/Universal/Metronome/Metronome.inf
++!if $(PS4) == TRUE
++  INF Ps4Pkg/Ps4ReturnDxe/Ps4ReturnDxe.inf
++  INF Ps4Pkg/Ps4RamDiskDxe/Ps4RamDiskDxe.inf
++  INF EmbeddedPkg/RealTimeClockRuntimeDxe/RealTimeClockRuntimeDxe.inf
++!else
+   INF PcAtChipsetPkg/PcatRealTimeClockRuntimeDxe/PcatRealTimeClockRuntimeDxe.inf
++!endif
+ 
+   !if $(CRYPTO_PROTOCOL_SUPPORT) == TRUE
+     !if $(CRYPTO_DRIVER_EXTERNAL_SUPPORT) == FALSE

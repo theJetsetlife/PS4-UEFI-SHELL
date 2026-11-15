@@ -1,0 +1,30 @@
+## @file
+#  TimerLib on the TSC for the PS4. Jaguar has no CPUID leaf 0x15 and the PS4's ACPI PM timer
+#  does not count, so the frequency comes from the shim's PS4_PLATFORM_INFO_HOB (falling back
+#  to PcdPs4TscFrequencyDefault).
+##
+
+[Defines]
+  INF_VERSION    = 0x00010005
+  BASE_NAME      = Ps4TscTimerLib
+  FILE_GUID      = d12593f0-8051-4e80-b280-cd3d941b5163
+  MODULE_TYPE    = BASE
+  VERSION_STRING = 1.0
+  LIBRARY_CLASS  = TimerLib
+
+[Sources]
+  Ps4TscTimerLib.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  Ps4Pkg/Ps4Pkg.dec
+
+[LibraryClasses]
+  BaseLib
+  HobLib
+
+[Guids]
+  gPs4PlatformInfoHobGuid
+
+[Pcd]
+  gPs4TokenSpaceGuid.PcdPs4TscFrequencyDefault

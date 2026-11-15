@@ -1,0 +1,35 @@
+## @file
+#  SerialPortLib that draws text onto the framebuffer amdgpu left scanning out, so DEBUG()
+#  output from the UEFI payload is visible on the TV (the PS4 has no reachable serial port).
+#  Write-only. All modules share one cursor kept in memory at PcdPs4FbConsoleState.
+##
+
+[Defines]
+  INF_VERSION    = 0x00010005
+  BASE_NAME      = Ps4FbSerialPortLib
+  FILE_GUID      = 4f3c1e7a-2b55-4b3e-9d61-6a1f0c8e2d47
+  MODULE_TYPE    = BASE
+  VERSION_STRING = 1.0
+  LIBRARY_CLASS  = SerialPortLib
+
+[Sources]
+  Ps4FbSerialPortLib.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  Ps4Pkg/Ps4Pkg.dec
+
+[LibraryClasses]
+  BaseLib
+  IoLib
+  Ps4ReturnLib
+
+[FixedPcd]
+  gPs4TokenSpaceGuid.PcdPs4FbBase
+  gPs4TokenSpaceGuid.PcdPs4FbWidth
+  gPs4TokenSpaceGuid.PcdPs4FbHeight
+  gPs4TokenSpaceGuid.PcdPs4FbStride
+  gPs4TokenSpaceGuid.PcdPs4FbConsoleState
+  gPs4TokenSpaceGuid.PcdPs4DebugPortE9
+  gPs4TokenSpaceGuid.PcdPs4LogBuffer
+  gPs4TokenSpaceGuid.PcdPs4LogSize
