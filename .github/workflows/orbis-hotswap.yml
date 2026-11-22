@@ -1,0 +1,59 @@
+name: Orbis HotSwap EFI
+
+on:
+  push:
+    branches:
+      - orbis-hotswap/edk2-ci
+    paths:
+      - '.github/workflows/orbis-hotswap.yml'
+      - 'edk2/OrbisHotSwapPkg/**'
+  pull_request:
+    paths:
+      - '.github/workflows/orbis-hotswap.yml'
+      - 'edk2/OrbisHotSwapPkg/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  edk2-x64:
+    name: Build OrbisHotSwap.efi (X64 / GCC)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Install EDK II build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            build-essential uuid-dev nasm acpica-tools python3 python3-setuptools \
+            python3-venv git ca-certificates
+      - name: Build EDK II BaseTools
+        run: make -C edk2/BaseTools -j2
+      - name: Compile OrbisHotSwap EFI
+        shell: bash
+        run: |
+          set -eo pipefail
+          cd edk2
+          mkdir -p Conf
+          source edksetup.sh
+          build -p OrbisHotSwapPkg/OrbisHotSwapPkg.dsc -a X64 -t GCC -b DEBUG -n 2
+      - name: Collect EFI binary
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          mapfile -t found < <(find edk2/Build/OrbisHotSwapPkg -name 'OrbisHotSwap.efi' -type f)
+          test "${#found[@]}" -ge 1
+          cp "${found[0]}" dist/OrbisHotSwap.efi
+          file dist/OrbisHotSwap.efi
+          sha256sum dist/OrbisHotSwap.efi > dist/SHA256SUMS
+      - name: Upload UEFI application
+        uses: actions/upload-artifact@v4
+        with:
+          name: OrbisHotSwap-v0.2-X64
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14
