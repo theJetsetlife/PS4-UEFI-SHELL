@@ -3,11 +3,13 @@
   BASE_NAME                      = OrbisHotSwap
   FILE_GUID                      = 214B5047-777A-4B64-AC38-89473030553A
   MODULE_TYPE                    = UEFI_APPLICATION
-  VERSION_STRING                 = 0.2
+  VERSION_STRING                 = 0.3
   ENTRY_POINT                    = UefiMain
 
 [Sources]
   OrbisHotSwap.c
+  SamuBridge.c
+  SamuBridge.h
 
 [Packages]
   MdePkg/MdePkg.dec

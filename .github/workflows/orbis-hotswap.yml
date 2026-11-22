@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - orbis-hotswap/edk2-ci
+      - orbis-hotswap/samu-key-shim
     paths:
       - '.github/workflows/orbis-hotswap.yml'
       - 'edk2/OrbisHotSwapPkg/**'
@@ -24,6 +25,19 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Ensure proprietary firmware is not tracked in HotSwap sources
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import subprocess
+          paths = subprocess.check_output(["git", "ls-files", "-z", "edk2/OrbisHotSwapPkg"]).decode().split("\0")
+          forbidden = (".self", ".pup", ".dec", ".pup.dec", ".keys", ".key")
+          blocked = [p for p in paths if p and (p.lower().endswith(forbidden) or Path(p).name.lower() in {"keys.json", "samu-keys.json"})]
+          if blocked:
+              raise SystemExit("Refusing to build with proprietary firmware/key files tracked: " + ", ".join(blocked))
+          print("Firmware/key artifact guard: passed")
+          PY
       - name: Install EDK II build dependencies
         run: |
           sudo apt-get update
@@ -53,7 +67,7 @@ jobs:
       - name: Upload UEFI application
         uses: actions/upload-artifact@v4
         with:
-          name: OrbisHotSwap-v0.2-X64
+          name: OrbisHotSwap-v0.3-X64
           path: dist/
           if-no-files-found: error
           retention-days: 14

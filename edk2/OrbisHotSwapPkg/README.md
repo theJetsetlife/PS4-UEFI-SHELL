@@ -1,23 +1,26 @@
-# OrbisHotSwap v0.2 — EDK II application
+# OrbisHotSwap v0.3 — EDK II application and SAMU interface
 
-This is the Orbis 5.53 SELF RAM-staging application, integrated into this repository's EDK II workspace.
+This package stages a user-supplied Orbis 5.53 SELF image in UEFI-owned RAM, reports memory diagnostics, releases the staging memory, and returns to the UEFI Shell. It does **not** transfer CPU control, replace OrbisOS, or implement a Sony boot protocol.
 
-**Scope:** Load a locally supplied `80010002_kernel.self` from the same FAT filesystem as the EFI app, copy its bytes into page-backed UEFI RAM, print staging and UEFI map diagnostics, then release memory. It does not transfer CPU control, replace OrbisOS, or implement a Sony boot protocol.
+Version 0.3 also runs a **non-hardware SAMU bridge ABI self-test**. The interface is deliberately unbound and cannot access secure key material.
 
-## GitHub Actions build
+## Build
 
-See `.github/workflows/orbis-hotswap.yml`. It builds `OrbisHotSwap.efi` using GCC5/X64 on Ubuntu and uploads **only the EFI application** as a CI artifact. No Sony firmware or kernel bytes are committed or uploaded.
-
-## Local build
-
-From the `edk2` directory:
+From the checked-in `edk2` workspace:
 
 ```bash
 make -C BaseTools -j2
+mkdir -p Conf
 . edksetup.sh
-build -p OrbisHotSwapPkg/OrbisHotSwapPkg.dsc -a X64 -t GCC5 -b DEBUG -n 2
+build -p OrbisHotSwapPkg/OrbisHotSwapPkg.dsc -a X64 -t GCC -b DEBUG -n 2
 ```
 
-Put the resulting `OrbisHotSwap.efi` and your own `80010002_kernel.self` in the root of a FAT volume. Launch `OrbisHotSwap.efi` from the UEFI Shell.
+GitHub Actions also builds this app: see `.github/workflows/orbis-hotswap.yml`. It publishes only the generated `OrbisHotSwap.efi` executable and its SHA-256 digest.
 
-Kernel content is user-supplied separately and deliberately absent from this Git repository and GitHub Actions build logs/artifacts.
+## Runtime
+
+On a FAT volume containing `OrbisHotSwap.efi`, optionally place a separately supplied file named `80010002_kernel.self` at its root. Launch the application from the UEFI Shell. The SAMU ABI self-test runs before image staging; the image itself is still required for staging.
+
+Read `SAMU_KEY_SHIM.md` and `COPYRIGHT_AND_PROVENANCE.md` before integrating further dependencies.
+
+**No Sony firmware, protected keys, or all-rights-reserved CFW Toolkit code is included in the repository or CI artifacts.**
