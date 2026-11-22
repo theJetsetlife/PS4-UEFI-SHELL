@@ -1,0 +1,28 @@
+[Defines]
+  INF_VERSION                    = 0x0001001B
+  BASE_NAME                      = OrbisHotSwap
+  FILE_GUID                      = 214B5047-777A-4B64-AC38-89473030553A
+  MODULE_TYPE                    = UEFI_APPLICATION
+  VERSION_STRING                 = 0.2
+  ENTRY_POINT                    = UefiMain
+
+[Sources]
+  OrbisHotSwap.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  UefiApplicationEntryPoint
+  UefiLib
+  UefiBootServicesTableLib
+  MemoryAllocationLib
+  BaseMemoryLib
+  PrintLib
+
+[Protocols]
+  gEfiLoadedImageProtocolGuid
+  gEfiSimpleFileSystemProtocolGuid
+
+[Guids]
+  gEfiFileInfoGuid

@@ -1,0 +1,8 @@
+{
+  "target": "Orbis firmware 5.53",
+  "payload": "80010002_kernel.self",
+  "size_bytes": 10589186,
+  "sha256": "3e4b23b634987729459ca8d2837063e211cece8998f7efaf2699579b1f0d919b",
+  "staging": "page-backed image copy, no transfer",
+  "handoff": "not implemented"
+}
