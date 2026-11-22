@@ -37,6 +37,7 @@ jobs:
         run: |
           set -eo pipefail
           cd edk2
+          mkdir -p Conf
           source edksetup.sh
           build -p OrbisHotSwapPkg/OrbisHotSwapPkg.dsc -a X64 -t GCC5 -b DEBUG -n 2
       - name: Collect EFI binary
