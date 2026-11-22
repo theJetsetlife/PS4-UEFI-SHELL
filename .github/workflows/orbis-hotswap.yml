@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   edk2-x64:
-    name: Build OrbisHotSwap.efi (X64 / GCC5)
+    name: Build OrbisHotSwap.efi (X64 / GCC)
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     steps:
@@ -39,7 +39,7 @@ jobs:
           cd edk2
           mkdir -p Conf
           source edksetup.sh
-          build -p OrbisHotSwapPkg/OrbisHotSwapPkg.dsc -a X64 -t GCC5 -b DEBUG -n 2
+          build -p OrbisHotSwapPkg/OrbisHotSwapPkg.dsc -a X64 -t GCC -b DEBUG -n 2
       - name: Collect EFI binary
         shell: bash
         run: |
