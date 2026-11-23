@@ -1,7 +1,7 @@
 [Defines]
   PLATFORM_NAME              = OrbisHotSwapPkg
   PLATFORM_GUID              = 71C107F4-570A-4F91-9E19-5BCB01579C81
-  PLATFORM_VERSION           = 0.2
+  PLATFORM_VERSION           = 0.3
   DSC_SPECIFICATION          = 0x0001001C
   OUTPUT_DIRECTORY          = Build/OrbisHotSwapPkg
   SUPPORTED_ARCHITECTURES    = X64

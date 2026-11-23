@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - orbis-hotswap/edk2-ci
+      - orbis-hotswap/samu-apu-survey
     paths:
       - '.github/workflows/orbis-hotswap.yml'
       - 'edk2/OrbisHotSwapPkg/**'
@@ -53,7 +54,7 @@ jobs:
       - name: Upload UEFI application
         uses: actions/upload-artifact@v4
         with:
-          name: OrbisHotSwap-v0.2-X64
+          name: OrbisHotSwap-v0.3-APU-survey-X64
           path: dist/
           if-no-files-found: error
           retention-days: 14
