@@ -7,6 +7,7 @@
 #include <Protocol/LoadedImage.h>
 #include <Protocol/SimpleFileSystem.h>
 #include <Guid/FileInfo.h>
+#include "ApuSurvey.h"
 
 #define IMAGE_LIMIT (128ULL * 1024ULL * 1024ULL)
 #define ORBIS_SELF_MAGIC 0x1D3D154FU
@@ -93,8 +94,9 @@ EFI_STATUS EFIAPI UefiMain(IN EFI_HANDLE ImageHandle, IN EFI_SYSTEM_TABLE *Syste
   UINT32 DescVer = 0;
   EFI_MEMORY_DESCRIPTOR *Map = NULL;
   (VOID)SystemTable;
-  Print(L"OrbisHotSwap 0.2 - Orbis SELF RAM staging\n");
+  Print(L"OrbisHotSwap 0.3 - SELF staging and APU PCI survey\n");
   Print(L"No ExitBootServices, control register edits, or kernel jumps.\n");
+  (VOID)Ev2ApuPciSurvey();
   Status = gBS->HandleProtocol(ImageHandle, &gEfiLoadedImageProtocolGuid, (VOID**)&Loaded);
   if (EFI_ERROR(Status)) goto Done;
   Status = gBS->HandleProtocol(Loaded->DeviceHandle, &gEfiSimpleFileSystemProtocolGuid, (VOID**)&Fs);
